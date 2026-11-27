@@ -8,7 +8,8 @@
 
 ## Descripción del problema
 Aplicación de consola en Java diseñada para registrar, consultar, procesar y almacenar las calificaciones (3 notas sobre 20) de los estudiantes de una asignatura. Mantiene la persistencia de datos mediante archivos de texto plano (`datos/estudiantes.txt`) y genera reportes estadísticos del rendimiento académico del curso.
-##Funcionalidades implementadas
+
+## funcionalidades implementadas
 
     Registro de estudiantes con validación de unicidad de código, caracteres prohibidos (;), campos vacíos y rango numérico de calificaciones (0 a 20).
 
@@ -20,7 +21,7 @@ Aplicación de consola en Java diseñada para registrar, consultar, procesar y a
 
     Persistencia automática al iniciar y cerrar el programa en datos/estudiantes.txt.
 
-##Limitaciones
+## Limitaciones
 
     La interfaz funciona únicamente mediante consola de texto.
 
